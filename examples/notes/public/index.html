@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Notes</title>
+  <link rel="icon" href="data:,">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <h1>Notes</h1>
+  <p id="status" role="status"></p>
+  <div id="connect"></div>
+  <div id="app" hidden>
+    <form id="add"><label>New note <input name="text" required autocomplete="off"></label> <button>Add</button></form>
+    <ul id="notes"></ul>
+    <button id="disconnect" type="button">Disconnect</button>
+  </div>
+</body>
+</html>

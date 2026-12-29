@@ -1,0 +1,25 @@
+{
+  "name": "ownfile",
+  "version": "0.1.0",
+  "description": "Keep an app's data as one JSON file in the user's own Google Drive, OneDrive or Dropbox: sign-in, sync without lost changes, no accounts and no database.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Julio E. Castillo Anselmi",
+  "repository": { "type": "git", "url": "git+https://github.com/julcasans/ownfile.git" },
+  "keywords": ["google-drive", "onedrive", "dropbox", "sync", "privacy", "local-first", "user-owned-data", "oauth"],
+  "exports": {
+    ".": { "types": "./types/index.d.ts", "default": "./src/index.js" },
+    "./broker": { "types": "./types/broker.d.ts", "default": "./src/broker.js" },
+    "./package.json": "./package.json"
+  },
+  "types": "./types/index.d.ts",
+  "files": ["src", "types"],
+  "sideEffects": false,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "types": "tsc -p test/types",
+    "example": "node examples/notes/server.js"
+  },
+  "devDependencies": { "typescript": "^5.9.0" }
+}
