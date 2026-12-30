@@ -130,6 +130,8 @@ npm run types
 npm run example   # a small app of notes, at http://localhost:8790
 ```
 
+To release a version: `npm version patch` (or `minor`) and `git push --follow-tags`. GitHub Actions tests it and publishes it to npm.
+
 ## Licence
 
 [MIT](LICENSE)
